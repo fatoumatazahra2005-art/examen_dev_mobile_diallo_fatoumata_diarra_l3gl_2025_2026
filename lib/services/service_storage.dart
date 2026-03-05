@@ -25,4 +25,14 @@ class ServiceStorage {
   bool get isOnboardingComplete{
     return _prefs.getBool(_keyOnboardingComplete) ?? false ;
   }
+
+  Future<void> setOnboardingStatus(bool value) async {
+    await _prefs.setBool(_keyOnboardingComplete, value);
+  }
+
+
+  Future<bool> getOnboardingStatus() async {
+    if (!_initialized) await init(); // assure que SharedPreferences est prêt
+    return _prefs.getBool(_keyOnboardingComplete) ?? false;
+  }
 }

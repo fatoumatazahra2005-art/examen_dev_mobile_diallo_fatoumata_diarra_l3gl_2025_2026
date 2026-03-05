@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:SunuTask/models/onboardingItems.dart';
-import 'package:SunuTask/core/constants/app_colors.dart';
-import 'package:SunuTask/core/constants/app_strings.dart';
+//import 'package:SunuTask/core/constants/app_colors.dart';
+//import 'package:SunuTask/core/constants/app_strings.dart';
 
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key});
